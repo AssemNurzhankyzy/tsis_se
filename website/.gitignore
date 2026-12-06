@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log
+.env
+.env.local
+*.pdf
+*.docx
+*transcript*
+*passport*
+*certificate_scan*

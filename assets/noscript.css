@@ -1,0 +1,15 @@
+.lang-fallback-note {
+  display: block !important;
+  background-color: var(--badge-bg);
+  color: var(--badge-text);
+  padding: 0.65rem 1rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.reveal {
+  opacity: 1 !important;
+  transform: none !important;
+}

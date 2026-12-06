@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#5b3fd1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:;" />
+  <title data-i18n-title="meta.contactTitle">Contact & Privacy — Assem Nurzhankyzy</title>
+  <meta name="description" content="Public university contact details and privacy statement for Assem Nurzhankyzy at KBTU." data-i18n-content="meta.contactDesc" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/kbtu-crest.svg" />
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("portfolio_theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = savedTheme || (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+        var savedLang = localStorage.getItem("portfolio_lang");
+        var langMap = { kz: "kk", ru: "ru", en: "en", tr: "tr" };
+        if (savedLang && langMap[savedLang]) {
+          document.documentElement.setAttribute("lang", langMap[savedLang]);
+          if (savedLang !== "en") {
+            document.documentElement.classList.add("i18n-loading");
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <noscript><style>.reveal{opacity:1 !important;transform:none !important;} html.i18n-loading body{visibility:visible !important;}</style></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="site-header sticky top-0 z-40 border-b">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-2.5 font-bold text-lg tracking-tight">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg brand-badge font-extrabold text-sm">AN</span>
+          <span data-i18n="brand.short">Assem N.</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6" aria-label="Primary navigation" data-i18n-aria="nav.ariaPrimary">
+          <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+          <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+          <a href="achievements.html" class="nav-link" data-i18n="nav.achievements">Achievements</a>
+          <a href="contact.html" class="nav-link active" aria-current="page" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-3">
+          <div class="lang-group inline-flex rounded-lg p-1 border" role="group" aria-label="Language switcher" data-i18n-aria="nav.ariaLang">
+            <button type="button" class="lang-btn" data-lang="kz" aria-pressed="false">KZ</button>
+            <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+          </div>
+          <button type="button" id="theme-toggle" class="icon-btn p-2 rounded-lg border" aria-label="Toggle dark mode" data-i18n-aria="nav.ariaTheme">
+            <svg class="w-5 h-5 sun-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+            </svg>
+            <svg class="w-5 h-5 moon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Fix 3.6: Compact visible language selector in mobile header + theme + hamburger -->
+        <div class="flex md:hidden items-center gap-1.5">
+          <div class="lang-group inline-flex rounded-lg p-0.5 border" role="group" aria-label="Mobile language switcher" data-i18n-aria="nav.ariaLangMobile">
+            <button type="button" class="lang-btn-compact" data-lang="kz" aria-pressed="false">KZ</button>
+            <button type="button" class="lang-btn-compact" data-lang="ru" aria-pressed="false">RU</button>
+            <button type="button" class="lang-btn-compact" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn-compact" data-lang="tr" aria-pressed="false">TR</button>
+          </div>
+          <button type="button" id="theme-toggle-mobile" class="icon-btn p-2 rounded-lg border" aria-label="Toggle dark mode" data-i18n-aria="nav.ariaTheme">
+            <svg class="w-5 h-5 sun-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+            </svg>
+            <svg class="w-5 h-5 moon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <button type="button" id="mobile-menu-btn" class="icon-btn p-2 rounded-lg border" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu" data-i18n-aria="nav.ariaMenu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t px-4 pt-3 pb-5 space-y-4 mobile-drawer">
+      <nav class="flex flex-col space-y-2" aria-label="Mobile navigation" data-i18n-aria="nav.ariaMobile">
+        <a href="index.html" class="mobile-nav-link" data-i18n="nav.home">Home</a>
+        <a href="about.html" class="mobile-nav-link" data-i18n="nav.about">About</a>
+        <a href="achievements.html" class="mobile-nav-link" data-i18n="nav.achievements">Achievements</a>
+        <a href="contact.html" class="mobile-nav-link active" aria-current="page" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="flex-1 py-12 sm:py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <header class="max-w-3xl space-y-3 reveal">
+        <p class="text-xs font-semibold uppercase tracking-wider accent-text" data-i18n="contact.eyebrow">Academic &amp; Career Outreach</p>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight heading-font" data-i18n="contact.title">Get in Touch</h1>
+        <p class="text-base sm:text-lg muted-text leading-relaxed" data-i18n="contact.lead">
+          For KBTU coursework inquiries, volunteering collaboration, or Machine Learning internship opportunities, reach out via my public university email.
+        </p>
+      </header>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <section class="surface-card p-6 sm:p-8 rounded-2xl border space-y-5" aria-labelledby="direct-contact-heading">
+            <h2 id="direct-contact-heading" class="text-xl font-bold heading-font" data-i18n="contact.directTitle">Public University Email</h2>
+            <p class="text-sm muted-text leading-relaxed" data-i18n="contact.directDesc">
+              To protect personal privacy, only my official KBTU academic address is published here.
+            </p>
+            <div class="p-4 rounded-xl border section-alt space-y-3">
+              <p class="text-xs font-semibold uppercase muted-text" data-i18n="contact.emailLabel">Email Address</p>
+              <p id="public-email" class="font-mono text-sm sm:text-base font-semibold break-all">ass_nurzhankyzy@kbtu.kz</p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <button type="button" id="copy-email-btn" class="btn-secondary px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold border transition" data-i18n="contact.copyBtn">
+                  Copy Email
+                </button>
+                <a href="mailto:ass_nurzhankyzy@kbtu.kz" class="btn-primary px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition" data-i18n="contact.directMailBtn">
+                  Email Directly
+                </a>
+              </div>
+              <p id="copy-status" class="text-xs font-medium accent-text min-h-[1rem]" role="status" aria-live="polite"></p>
+            </div>
+          </section>
+
+          <!-- Fix 2.2: Dedicated Privacy Statement Block -->
+          <section id="privacy-statement" class="surface-card p-6 sm:p-8 rounded-2xl border space-y-3" aria-labelledby="privacy-heading">
+            <h2 id="privacy-heading" class="text-lg font-bold heading-font" data-i18n="contact.privacyTitle">Privacy Statement</h2>
+            <p class="text-xs sm:text-sm muted-text leading-relaxed" data-i18n="contact.privacyBody">
+              This static website publishes only approved academic and extracurricular details. Home address, phone number, academic grades/GPA, and document serial numbers are intentionally omitted, and all photos have EXIF/GPS metadata stripped. This site uses no tracking cookies; theme and language preferences stay locally in your browser's localStorage. Contact inquiries may be sent to ass_nurzhankyzy@kbtu.kz.
+            </p>
+          </section>
+        </div>
+
+        <section class="lg:col-span-7 surface-card p-6 sm:p-8 rounded-2xl border space-y-5 reveal" aria-labelledby="form-heading">
+          <h2 id="form-heading" class="text-xl font-bold heading-font" data-i18n="contact.formTitle">Compose Validated Message</h2>
+          <p class="text-sm muted-text" data-i18n="contact.formDesc">
+            Complete the fields below to prepare a formatted email in your default mail client.
+          </p>
+
+          <form id="contact-form" class="space-y-4" novalidate>
+            <div>
+              <label for="sender-name" class="block text-sm font-semibold mb-1.5" data-i18n="contact.labelName">Your Name</label>
+              <input type="text" id="sender-name" name="name" required maxlength="80" aria-describedby="err-name" class="form-input w-full px-4 py-2.5 rounded-xl border text-sm" placeholder="Enter your name" data-i18n-placeholder="contact.phName" />
+              <p id="err-name" class="text-xs error-text mt-1 min-h-[1rem]" aria-live="polite"></p>
+            </div>
+
+            <div>
+              <label for="sender-email" class="block text-sm font-semibold mb-1.5" data-i18n="contact.labelEmail">Your Email</label>
+              <input type="email" id="sender-email" name="email" required maxlength="120" aria-describedby="err-email" class="form-input w-full px-4 py-2.5 rounded-xl border text-sm" placeholder="you@example.com" data-i18n-placeholder="contact.phEmail" />
+              <p id="err-email" class="text-xs error-text mt-1 min-h-[1rem]" aria-live="polite"></p>
+            </div>
+
+            <div>
+              <label for="sender-message" class="block text-sm font-semibold mb-1.5" data-i18n="contact.labelMessage">Message</label>
+              <textarea id="sender-message" name="message" rows="4" required maxlength="1000" aria-describedby="err-message" class="form-input w-full px-4 py-2.5 rounded-xl border text-sm" placeholder="Write your message here..." data-i18n-placeholder="contact.phMessage"></textarea>
+              <p id="err-message" class="text-xs error-text mt-1 min-h-[1rem]" aria-live="polite"></p>
+            </div>
+
+            <div class="pt-1 flex items-center justify-between gap-4">
+              <button type="submit" class="btn-primary px-6 py-3 rounded-xl font-semibold text-sm transition" data-i18n="contact.submitBtn">
+                Prepare Email Draft
+              </button>
+              <p id="form-feedback" class="text-xs font-medium accent-text" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer border-t py-8 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm muted-text">
+      <p data-i18n="footer.copy">© 2026 Assem Nurzhankyzy • KBTU Information Systems</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="index.html" class="hover:underline" data-i18n="nav.home">Home</a>
+        <a href="about.html" class="hover:underline" data-i18n="nav.about">About</a>
+        <a href="achievements.html" class="hover:underline" data-i18n="nav.achievements">Achievements</a>
+        <a href="contact.html#privacy-statement" class="hover:underline" data-i18n="footer.privacy">Privacy Statement</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" data-i18n-aria="nav.backToTop">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"></path>
+    </svg>
+  </button>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

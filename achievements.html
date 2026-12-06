@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#5b3fd1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:;" />
+  <title data-i18n-title="meta.achTitle">Skills, Projects & Achievements — Assem Nurzhankyzy</title>
+  <meta name="description" content="Academic projects, technical skills, volunteering certificates, IELTS 6.5 (B2), and STEM achievements of Assem Nurzhankyzy." data-i18n-content="meta.achDesc" />
+  <link rel="icon" type="image/png" href="assets/img/kbtu-logo.png" />
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("portfolio_theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = savedTheme || (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+        var savedAccent = localStorage.getItem("portfolio_accent");
+        if (savedAccent === "glacier" || savedAccent === "theatre") { document.documentElement.setAttribute("data-accent", savedAccent); }
+        var savedLang = localStorage.getItem("portfolio_lang");
+        var langMap = { kz: "kk", ru: "ru", en: "en", tr: "tr" };
+        if (savedLang && langMap[savedLang]) {
+          document.documentElement.setAttribute("lang", langMap[savedLang]);
+          if (savedLang !== "en") {
+            document.documentElement.classList.add("i18n-loading");
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <noscript><style>.reveal{opacity:1 !important;transform:none !important;} html.i18n-loading body{visibility:visible !important;}</style></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="site-header sticky top-0 z-40 border-b">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-2.5 font-bold text-lg tracking-tight">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg brand-badge font-extrabold text-sm">AN</span>
+          <span data-i18n="brand.short">Assem N.</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6" aria-label="Primary navigation" data-i18n-aria="nav.ariaPrimary">
+          <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+          <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+          <a href="achievements.html" class="nav-link active" aria-current="page" data-i18n="nav.achievements">Achievements</a>
+          <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-3">
+          <div class="lang-group inline-flex rounded-lg p-1 border" role="group" aria-label="Language switcher" data-i18n-aria="nav.ariaLang">
+            <button type="button" class="lang-btn" data-lang="kz" aria-pressed="false">KZ</button>
+            <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+          </div>
+                    <div class="accent-group" role="group" aria-label="Accent mood" data-i18n-aria="nav.ariaAccent">
+            <button type="button" class="accent-dot" data-accent-val="indigo" aria-pressed="true" aria-label="KBTU Indigo" data-i18n-aria="nav.accentIndigo"></button>
+            <button type="button" class="accent-dot" data-accent-val="glacier" aria-pressed="false" aria-label="Bogdanovich Glacier" data-i18n-aria="nav.accentGlacier"></button>
+            <button type="button" class="accent-dot" data-accent-val="theatre" aria-pressed="false" aria-label="Theatre Stage" data-i18n-aria="nav.accentTheatre"></button>
+          </div>
+          <button type="button" data-cmd-open class="icon-btn px-2.5 py-1.5 rounded-lg border text-xs font-semibold" aria-label="Quick Jump (Ctrl+K)" data-i18n-aria="nav.cmdOpen">⌘K</button>
+          <button type="button" id="theme-toggle" class="icon-btn p-2 rounded-lg border" aria-label="Toggle dark mode" data-i18n-aria="nav.ariaTheme">
+            <svg class="w-5 h-5 sun-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+            </svg>
+            <svg class="w-5 h-5 moon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Fix 3.6: Compact visible language selector in mobile header + theme + hamburger -->
+        <div class="flex md:hidden items-center gap-1.5">
+          <div class="lang-group inline-flex rounded-lg p-0.5 border" role="group" aria-label="Mobile language switcher" data-i18n-aria="nav.ariaLangMobile">
+            <button type="button" class="lang-btn-compact" data-lang="kz" aria-pressed="false">KZ</button>
+            <button type="button" class="lang-btn-compact" data-lang="ru" aria-pressed="false">RU</button>
+            <button type="button" class="lang-btn-compact" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn-compact" data-lang="tr" aria-pressed="false">TR</button>
+          </div>
+          <button type="button" data-cmd-open class="icon-btn px-2 py-1.5 rounded-lg border text-xs font-semibold" aria-label="Quick Jump (Ctrl+K)" data-i18n-aria="nav.cmdOpen">⌘K</button>
+          <button type="button" id="theme-toggle-mobile" class="icon-btn p-2 rounded-lg border" aria-label="Toggle dark mode" data-i18n-aria="nav.ariaTheme">
+            <svg class="w-5 h-5 sun-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+            </svg>
+            <svg class="w-5 h-5 moon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <button type="button" id="mobile-menu-btn" class="icon-btn p-2 rounded-lg border" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu" data-i18n-aria="nav.ariaMenu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t px-4 pt-3 pb-5 space-y-4 mobile-drawer">
+      <nav class="flex flex-col space-y-2" aria-label="Mobile navigation" data-i18n-aria="nav.ariaMobile">
+        <a href="index.html" class="mobile-nav-link" data-i18n="nav.home">Home</a>
+        <a href="about.html" class="mobile-nav-link" data-i18n="nav.about">About</a>
+        <a href="achievements.html" class="mobile-nav-link active" aria-current="page" data-i18n="nav.achievements">Achievements</a>
+        <a href="contact.html" class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="flex-1 py-12 sm:py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <header class="max-w-3xl space-y-3 reveal">
+        <p class="text-xs font-semibold uppercase tracking-wider accent-text" data-i18n="ach.eyebrow">Selected Milestones &amp; Work</p>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight heading-font" data-i18n="ach.title">Skills, Projects &amp; Achievements</h1>
+        <p class="text-base sm:text-lg muted-text leading-relaxed" data-i18n="ach.lead">
+          Selected academic projects, technical skills, English proficiency credentials, and community volunteering recognitions. Personal document serials are withheld for privacy.
+        </p>
+      </header>
+
+      <!-- Fix 2.1: Dedicated Skills & Academic Projects Section -->
+      <section class="space-y-5 reveal" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="text-2xl font-bold heading-font" data-i18n="ach.projectsHeading">Skills &amp; Academic Projects</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="surface-card p-6 sm:p-8 rounded-2xl border flex flex-col justify-between gap-4">
+            <div class="space-y-3">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold pill-badge inline-flex" data-i18n="ach.p1Tag">Web &amp; Accessibility</span>
+              <h3 class="text-xl font-bold heading-font" data-i18n="ach.p1Title">Multilingual Personal Portfolio Website (TSIS #01)</h3>
+              <p class="text-sm muted-text leading-relaxed" data-i18n="ach.p1Body">
+                Engineered a responsive, WCAG 2.1 AA static portfolio supporting 4 languages (KZ, RU, EN, TR), dark/light themes, and privacy-by-design architecture.
+              </p>
+            </div>
+            <p class="text-xs font-semibold accent-text" data-i18n="ach.p1Stack">HTML5 • Self-Contained CSS • Vanilla ES6 JS • JSON i18n</p>
+          </article>
+
+          <article class="surface-card p-6 sm:p-8 rounded-2xl border flex flex-col justify-between gap-4">
+            <div class="space-y-3">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold pill-badge inline-flex" data-i18n="ach.p2Tag">Machine Learning &amp; Data</span>
+              <h3 class="text-xl font-bold heading-font" data-i18n="ach.p2Title">ML &amp; Relational Database Coursework Labs</h3>
+              <p class="text-sm muted-text leading-relaxed" data-i18n="ach.p2Body">
+                Built supervised classification pipelines in Python (CSCI3237) and designed normalized relational schemas with ER diagrams and SQL queries (CSCI2104).
+              </p>
+            </div>
+            <p class="text-xs font-semibold accent-text" data-i18n="ach.p2Stack">Python • Statistics • SQL • Data Modeling • OOP</p>
+          </article>
+        </div>
+      </section>
+<section class="surface-card p-6 sm:p-8 rounded-2xl border space-y-5 reveal" aria-labelledby="skills-heading">
+        <h2 id="skills-heading" class="text-2xl font-bold heading-font" data-i18n="ach.skillsTitle">Technical Stack &amp; Competencies</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-sm">
+          <div class="p-3.5 rounded-xl border section-alt font-medium" data-i18n="ach.skill1">Python &amp; Machine Learning (scikit-learn, pandas, NumPy)</div>
+          <div class="p-3.5 rounded-xl border section-alt font-medium" data-i18n="ach.skill2">SQL &amp; Relational Database Design (PostgreSQL, ER Modeling)</div>
+          <div class="p-3.5 rounded-xl border section-alt font-medium" data-i18n="ach.skill3">Semantic HTML5, CSS3, Responsive UI &amp; WCAG 2.1 AA</div>
+          <div class="p-3.5 rounded-xl border section-alt font-medium" data-i18n="ach.skill4">Vanilla ES6 JavaScript, DOM &amp; JSON i18n Architecture</div>
+          <div class="p-3.5 rounded-xl border section-alt font-medium" data-i18n="ach.skill5">Java / C++ OOP, Data Structures &amp; Algorithms</div>
+          <div class="p-3.5 rounded-xl border section-alt font-medium" data-i18n="ach.skill6">Git Workflow, Agentic Code Review &amp; InfinityFree Deployment</div>
+        </div>
+      </section>
+
+      <section class="space-y-5 reveal" aria-labelledby="vol-heading">
+        <h2 id="vol-heading" class="text-2xl font-bold heading-font" data-i18n="ach.volHeading">Volunteering &amp; Community Impact</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="flip-card" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <div class="photo-frame aspect-[4/3] w-full">
+                  <img src="assets/img/vol-kbtu-mentor.jpg" alt="KBTU School of Information Technology and Engineering (SITE) Mentor badge and lanyard" data-i18n-alt="about.photoMentorAlt" loading="lazy" />
+                </div>
+                <div class="p-5 space-y-1.5 flex-1">
+                  <span class="text-xs font-bold uppercase tracking-wide accent-text" data-i18n="ach.v1Tag">University Mentorship</span>
+                  <h3 class="text-lg font-bold" data-i18n="ach.v1Title">KBTU SITE Peer Mentor</h3>
+                  <p class="text-xs muted-text" data-i18n="ach.v1Meta">KBTU SITE • Almaty</p>
+                </div>
+              </div>
+              <div class="flip-card-back">
+                <span class="text-xs font-bold uppercase tracking-wide accent-text" data-i18n="ach.v1Tag">University Mentorship</span>
+                <h3 class="text-lg font-bold" data-i18n="ach.v1Title">KBTU SITE Peer Mentor</h3>
+                <p class="text-sm muted-text leading-relaxed" data-i18n="ach.v1Body">Mentored incoming freshmen at KBTU's School of Information Technology and Engineering, guiding them on academic adaptation, lab workflows, and student life.</p>
+                <p class="text-xs font-semibold accent-text pt-2" data-i18n="ach.v1Meta">KBTU SITE • Almaty</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <div class="photo-frame aspect-[4/3] w-full">
+                  <img src="assets/img/vol-concert-stage.jpg" alt="Concert hall stage during an inclusive family and children's event in Almaty" data-i18n-alt="about.photoConcertAlt" loading="lazy" />
+                </div>
+                <div class="p-5 space-y-1.5 flex-1">
+                  <span class="text-xs font-bold uppercase tracking-wide accent-text" data-i18n="ach.v2Tag">Inclusive Events</span>
+                  <h3 class="text-lg font-bold" data-i18n="ach.v2Title">Concerts for Children with Disabilities</h3>
+                  <p class="text-xs muted-text" data-i18n="ach.v2Meta">Community Charity Concerts • Almaty</p>
+                </div>
+              </div>
+              <div class="flip-card-back">
+                <span class="text-xs font-bold uppercase tracking-wide accent-text" data-i18n="ach.v2Tag">Inclusive Events</span>
+                <h3 class="text-lg font-bold" data-i18n="ach.v2Title">Concerts for Children with Disabilities</h3>
+                <p class="text-sm muted-text leading-relaxed" data-i18n="ach.v2Body">Supported inclusive charity concerts for children with disabilities, helping with backstage coordination, guest hospitality, and accessible event flow.</p>
+                <p class="text-xs font-semibold accent-text pt-2" data-i18n="ach.v2Meta">Community Charity Concerts • Almaty</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <div class="photo-frame aspect-[4/3] w-full">
+                  <img src="assets/img/vol-theatre-stage.jpg" alt="Atmospheric independent theatre stage with props and warm pendant lights" data-i18n-alt="about.photoTheatreAlt" loading="lazy" />
+                </div>
+                <div class="p-5 space-y-1.5 flex-1">
+                  <span class="text-xs font-bold uppercase tracking-wide accent-text" data-i18n="ach.v3Tag">Arts &amp; Culture</span>
+                  <h3 class="text-lg font-bold" data-i18n="ach.v3Title">Independent Theatre Volunteering</h3>
+                  <p class="text-xs muted-text" data-i18n="ach.v3Meta">Almaty Theatre Scene</p>
+                </div>
+              </div>
+              <div class="flip-card-back">
+                <span class="text-xs font-bold uppercase tracking-wide accent-text" data-i18n="ach.v3Tag">Arts &amp; Culture</span>
+                <h3 class="text-lg font-bold" data-i18n="ach.v3Title">Independent Theatre Volunteering</h3>
+                <p class="text-sm muted-text leading-relaxed" data-i18n="ach.v3Body">Assisted independent theatre teams with stage props, spatial setup, and audience welcoming during live experimental performances.</p>
+                <p class="text-xs font-semibold accent-text pt-2" data-i18n="ach.v3Meta">Almaty Theatre Scene</p>
+              </div>
+            </div>
+          </div>
+</div>
+      </section>
+
+      <section class="space-y-5 reveal" aria-labelledby="certs-heading">
+        <h2 id="certs-heading" class="text-2xl font-bold heading-font" data-i18n="ach.certsHeading">Certificates &amp; Volunteering</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="surface-card p-6 sm:p-8 rounded-2xl border flex flex-col justify-between gap-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold pill-badge" data-i18n="ach.catVolunteer">Volunteering</span>
+                <img src="assets/img/cert-badge.svg" alt="" class="w-9 h-9" width="36" height="36" />
+              </div>
+              <h3 class="text-xl font-bold heading-font" data-i18n="ach.c1Title">KBTU Volunteering Certificates</h3>
+              <p class="text-sm muted-text leading-relaxed" data-i18n="ach.c1Body">
+                Awarded a Letter of Appreciation for volunteering during KBTU Freshmen Orientation Week (August 25–28, 2026), helping new students adapt to university life.
+              </p>
+            </div>
+            <figure class="space-y-2">
+              <div class="photo-frame aspect-[4/3] w-full bg-white">
+                <img src="assets/img/cert-kbtu-orientation-2026.jpg" alt="KBTU Freshmen Orientation Week Letter of Appreciation awarded to Assem Nurzhankyzy" loading="lazy" class="object-contain" />
+              </div>
+            </figure>
+            <p class="text-xs font-medium accent-text" data-i18n="ach.c1Meta">Kazakh-British Technical University • Almaty</p>
+          </article>
+
+          <article class="surface-card p-6 sm:p-8 rounded-2xl border flex flex-col justify-between gap-5">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold pill-badge" data-i18n="ach.catCivic">Civic Event</span>
+                <img src="assets/img/cert-badge.svg" alt="" class="w-9 h-9" width="36" height="36" />
+              </div>
+              <h3 class="text-xl font-bold heading-font" data-i18n="ach.c2Title">Almaty Marathon Volunteering Certificate</h3>
+              <p class="text-sm muted-text leading-relaxed" data-i18n="ach.c2Body">
+                Recognized for logistical and runner-support volunteering at the Almaty Marathon, demonstrating reliability and teamwork under high-energy event conditions.
+              </p>
+              <figure class="space-y-1.5">
+                <div class="photo-frame aspect-[4/3]">
+                  <img src="assets/img/cert-marathon-2026.jpg" alt="Almaty Marathon 2026 Volunteer Certificate awarded to Assem Nurzhankyzy" loading="lazy" />
+            </div>
+            <div class="photo-frame aspect-[4/3] w-full">
+              <img src="assets/img/ach-marathon.jpg" alt="Assem Nurzhankyzy cheering runners as a volunteer at the Almaty Marathon" data-i18n-alt="ach.marathonPhotoAlt" loading="lazy" width="768" height="576" />
+                </div>
+                <figcaption class="text-xs muted-text" data-i18n="ach.marathonCaption">Volunteering along the Almaty Marathon route.</figcaption>
+              </figure>
+            </div>
+            <p class="text-xs font-medium accent-text" data-i18n="ach.c2Meta">Almaty Marathon</p>
+          </article>
+
+          <article class="surface-card p-6 sm:p-8 rounded-2xl border flex flex-col justify-between gap-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold pill-badge" data-i18n="ach.catLang">Language Proficiency</span>
+                <img src="assets/img/cert-badge.svg" alt="" class="w-9 h-9" width="36" height="36" />
+              </div>
+              <h3 class="text-xl font-bold heading-font" data-i18n="ach.c3Title">IELTS Academic — Band 6.5 (CEFR B2)</h3>
+              <p class="text-sm muted-text leading-relaxed" data-i18n="ach.c3Body">
+                Demonstrated upper-intermediate English proficiency across reading, listening, writing, and speaking for technical university coursework and international collaboration.
+              </p>
+            </div>
+            <p class="text-xs font-medium accent-text" data-i18n="ach.c3Meta">International English Language Testing System</p>
+          </article>
+
+          <article class="surface-card p-6 sm:p-8 rounded-2xl border flex flex-col justify-between gap-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold pill-badge" data-i18n="ach.catStem">STEM Excellence</span>
+                <img src="assets/img/cert-badge.svg" alt="" class="w-9 h-9" width="36" height="36" />
+              </div>
+              <h3 class="text-xl font-bold heading-font" data-i18n="ach.c4Title">Mathematics &amp; Informatics High School Certificates</h3>
+              <p class="text-sm muted-text leading-relaxed" data-i18n="ach.c4Body">
+                Earned high school certificates in Mathematics and Informatics at Berdikulov school (Uzynagash), forming the quantitative basis for Information Systems and ML Engineering.
+              </p>
+            </div>
+            <p class="text-xs font-medium accent-text" data-i18n="ach.c4Meta">Berdikulov School, Uzynagash</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer border-t py-8 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm muted-text">
+      <p data-i18n="footer.copy">© 2026 Assem Nurzhankyzy • KBTU Information Systems</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="index.html" class="hover:underline" data-i18n="nav.home">Home</a>
+        <a href="about.html" class="hover:underline" data-i18n="nav.about">About</a>
+        <a href="contact.html" class="hover:underline" data-i18n="nav.contact">Contact</a>
+        <a href="contact.html#privacy-statement" class="hover:underline" data-i18n="footer.privacy">Privacy Statement</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" data-i18n-aria="nav.backToTop">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"></path>
+    </svg>
+  </button>
+  <div id="cmd-palette" class="cmd-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Quick Jump">
+    <div class="cmd-dialog">
+      <div class="flex items-center gap-2 p-3 border-b">
+        <input id="cmd-input" type="search" class="w-full bg-transparent text-sm outline-none" placeholder="Jump to section or action..." data-i18n-placeholder="cmd.placeholder" />
+        <button type="button" id="cmd-close" class="lightbox-btn shrink-0" aria-label="Close quick jump" data-i18n-aria="cmd.close">&times;</button>
+      </div>
+      <div id="cmd-list" class="p-2 space-y-1 max-h-80 overflow-y-auto">
+        <button type="button" class="cmd-item" data-href="index.html"><span data-i18n="cmd.home">Home — Overview &amp; Pillars</span><span class="text-xs muted-text">index</span></button>
+        <button type="button" class="cmd-item" data-href="about.html"><span data-i18n="cmd.story">About — Who I Am &amp; Education</span><span class="text-xs muted-text">about</span></button>
+        <button type="button" class="cmd-item" data-href="about.html#subjects-heading"><span data-i18n="cmd.courses">About — 29 KBTU Courses</span><span class="text-xs muted-text">courses</span></button>
+        <button type="button" class="cmd-item" data-href="about.html#skyline-heading"><span data-i18n="cmd.skyline">About — Trans-Ili Alatau Skyline</span><span class="text-xs muted-text">skyline</span></button>
+        <button type="button" class="cmd-item" data-href="about.html#gallery-heading"><span data-i18n="cmd.gallery">About — Photo Gallery &amp; Lightbox</span><span class="text-xs muted-text">gallery</span></button>
+        <button type="button" class="cmd-item" data-href="achievements.html#vol-heading"><span data-i18n="cmd.vol">Achievements — Mentoring, Concerts &amp; Theatre</span><span class="text-xs muted-text">volunteer</span></button>
+        <button type="button" class="cmd-item" data-href="contact.html"><span data-i18n="cmd.contact">Contact — Email &amp; Privacy Statement</span><span class="text-xs muted-text">contact</span></button>
+      </div>
+      <p id="cmd-empty" class="hidden p-4 text-center text-sm muted-text" data-i18n="cmd.empty">No matching sections found.</p>
+    </div>
+  </div>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

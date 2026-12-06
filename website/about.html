@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#5b3fd1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:;" />
+  <title data-i18n-title="meta.aboutTitle">About — Assem Nurzhankyzy</title>
+  <meta name="description" content="Academic background, completed KBTU Information Systems courses, extracurriculars, and interests of Assem Nurzhankyzy." data-i18n-content="meta.aboutDesc" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/kbtu-crest.svg" />
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("portfolio_theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = savedTheme || (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+        var savedLang = localStorage.getItem("portfolio_lang");
+        var langMap = { kz: "kk", ru: "ru", en: "en", tr: "tr" };
+        if (savedLang && langMap[savedLang]) {
+          document.documentElement.setAttribute("lang", langMap[savedLang]);
+          if (savedLang !== "en") {
+            document.documentElement.classList.add("i18n-loading");
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <noscript><style>.reveal{opacity:1 !important;transform:none !important;} html.i18n-loading body{visibility:visible !important;}</style></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="site-header sticky top-0 z-40 border-b">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-2.5 font-bold text-lg tracking-tight">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg brand-badge font-extrabold text-sm">AN</span>
+          <span data-i18n="brand.short">Assem N.</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6" aria-label="Primary navigation" data-i18n-aria="nav.ariaPrimary">
+          <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+          <a href="about.html" class="nav-link active" aria-current="page" data-i18n="nav.about">About</a>
+          <a href="achievements.html" class="nav-link" data-i18n="nav.achievements">Achievements</a>
+          <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-3">
+          <div class="lang-group inline-flex rounded-lg p-1 border" role="group" aria-label="Language switcher" data-i18n-aria="nav.ariaLang">
+            <button type="button" class="lang-btn" data-lang="kz" aria-pressed="false">KZ</button>
+            <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+          </div>
+          <button type="button" id="theme-toggle" class="icon-btn p-2 rounded-lg border" aria-label="Toggle dark mode" data-i18n-aria="nav.ariaTheme">
+            <svg class="w-5 h-5 sun-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+            </svg>
+            <svg class="w-5 h-5 moon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Fix 3.6: Compact visible language selector in mobile header + theme + hamburger -->
+        <div class="flex md:hidden items-center gap-1.5">
+          <div class="lang-group inline-flex rounded-lg p-0.5 border" role="group" aria-label="Mobile language switcher" data-i18n-aria="nav.ariaLangMobile">
+            <button type="button" class="lang-btn-compact" data-lang="kz" aria-pressed="false">KZ</button>
+            <button type="button" class="lang-btn-compact" data-lang="ru" aria-pressed="false">RU</button>
+            <button type="button" class="lang-btn-compact" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn-compact" data-lang="tr" aria-pressed="false">TR</button>
+          </div>
+          <button type="button" id="theme-toggle-mobile" class="icon-btn p-2 rounded-lg border" aria-label="Toggle dark mode" data-i18n-aria="nav.ariaTheme">
+            <svg class="w-5 h-5 sun-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+            </svg>
+            <svg class="w-5 h-5 moon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <button type="button" id="mobile-menu-btn" class="icon-btn p-2 rounded-lg border" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu" data-i18n-aria="nav.ariaMenu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t px-4 pt-3 pb-5 space-y-4 mobile-drawer">
+      <nav class="flex flex-col space-y-2" aria-label="Mobile navigation" data-i18n-aria="nav.ariaMobile">
+        <a href="index.html" class="mobile-nav-link" data-i18n="nav.home">Home</a>
+        <a href="about.html" class="mobile-nav-link active" aria-current="page" data-i18n="nav.about">About</a>
+        <a href="achievements.html" class="mobile-nav-link" data-i18n="nav.achievements">Achievements</a>
+        <a href="contact.html" class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="flex-1 py-12 sm:py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <header class="max-w-3xl space-y-3 reveal">
+        <p class="text-xs font-semibold uppercase tracking-wider accent-text" data-i18n="about.eyebrow">Academic &amp; Personal Profile</p>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight heading-font" data-i18n="about.title">About Assem Nurzhankyzy</h1>
+        <p class="text-base sm:text-lg muted-text leading-relaxed" data-i18n="about.lead">
+          Native Kazakh speaker and Information Systems undergraduate at Kazakh-British Technical University, combining analytical curiosity with community leadership.
+        </p>
+      </header>
+
+            <section class="surface-card p-6 sm:p-8 rounded-2xl border space-y-4 reveal" aria-labelledby="story-heading">
+        <h2 id="story-heading" class="text-xl font-bold heading-font" data-i18n="about.storyTitle">Who I Am — Story &amp; Values</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm sm:text-base leading-relaxed muted-text">
+          <p data-i18n="about.storyP1">Growing up in Uzynagash and studying at Berdikulov School sparked my curiosity for mathematics, logic, and how systems work. Moving to Almaty to study Information Systems at KBTU's School of Information Technology and Engineering (SITE) turned that curiosity into an engineering discipline.</p>
+          <p data-i18n="about.storyP2">Outside the classroom, I recharge in the mountains above Almaty—hiking to Peak Kumbel (3,180 m), Furmanov Peak (3,053 m), Big Almaty Lake, and the Bogdanovich Glacier ice cave—and give back through KBTU SITE peer mentoring, inclusive concerts for children with disabilities, and independent theatre volunteering.</p>
+        </div>
+      </section>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <section class="lg:col-span-5 surface-card p-6 sm:p-8 rounded-2xl border space-y-5 reveal" aria-labelledby="edu-heading">
+          <div class="flex items-center gap-3">
+            <img src="assets/img/kbtu-crest.svg" alt="" class="w-11 h-11" width="44" height="44" />
+            <h2 id="edu-heading" class="text-xl font-bold heading-font" data-i18n="about.eduTitle">Education Background</h2>
+          </div>
+
+          <div class="space-y-4">
+            <div class="p-4 rounded-xl border section-alt space-y-1">
+              <p class="text-xs font-semibold uppercase accent-text" data-i18n="about.uniBadge">Current University</p>
+              <h3 class="font-bold text-base" data-i18n="about.uniName">Kazakh-British Technical University (KBTU)</h3>
+              <p class="text-sm muted-text" data-i18n="about.uniMajor">Major: Information Systems • Almaty, Kazakhstan</p>
+            </div>
+
+            <div class="p-4 rounded-xl border section-alt space-y-1">
+              <p class="text-xs font-semibold uppercase accent-text" data-i18n="about.schoolBadge">Previous High School</p>
+              <h3 class="font-bold text-base" data-i18n="about.schoolName">Berdikulov School, Uzynagash</h3>
+              <p class="text-sm muted-text" data-i18n="about.schoolDetail">Strong academic track in Mathematics and Informatics.</p>
+            </div>
+          </div>
+
+          <figure class="space-y-2 pt-1">
+            <div class="photo-frame aspect-[3/4] max-h-80 w-full">
+              <img src="assets/img/about-kbtu-hall.jpg" alt="Assem Nurzhankyzy in KBTU Independence Hall wearing a shirt with a Kazakh quote about intellect, science, willpower, and conscience" data-i18n-alt="about.hallPhotoAlt" loading="lazy" width="768" height="1024" />
+            </div>
+            <figcaption class="text-xs muted-text" data-i18n="about.hallCaption">
+              KBTU Independence Hall — Inspired by Abai Qunanbaiuly's words on intellect, science, willpower, and conscience.
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="lg:col-span-7 surface-card p-6 sm:p-8 rounded-2xl border space-y-5 reveal" aria-labelledby="subjects-heading">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <h2 id="subjects-heading" class="text-xl font-bold heading-font" data-i18n="about.subjectsTitle">Completed &amp; Current KBTU Courses</h2>
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md pill-badge" data-i18n="about.subjectsTag">Curriculum Log</span>
+          </div>
+          <p class="text-sm muted-text leading-relaxed" data-i18n="about.subjectsDesc">
+            University subjects completed at KBTU with brief descriptions of core technical courses (grades omitted for privacy):
+          </p>
+
+          <!-- Fix 2.3: Core Technical Course Descriptions -->
+          <div class="space-y-2.5">
+            <h3 class="text-sm font-bold uppercase tracking-wider accent-text" data-i18n="about.keyCoursesTitle">Core Technical Course Descriptions</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+              <div class="course-chip space-y-1">
+                <p class="font-bold" data-i18n="about.kcMLTitle">CSCI3237 — Introduction to Machine Learning</p>
+                <p class="muted-text" data-i18n="about.kcMLDesc">Covers supervised and unsupervised learning, model evaluation, regression, classification, and feature engineering.</p>
+              </div>
+              <div class="course-chip space-y-1">
+                <p class="font-bold" data-i18n="about.kcDBTitle">CSCI2104 — Databases</p>
+                <p class="muted-text" data-i18n="about.kcDBDesc">Focuses on relational data modeling, entity-relationship diagrams, SQL querying, normalization, and transaction integrity.</p>
+              </div>
+              <div class="course-chip space-y-1">
+                <p class="font-bold" data-i18n="about.kcAlgoTitle">CSCI2105 — Algorithms and Data Structures</p>
+                <p class="muted-text" data-i18n="about.kcAlgoDesc">Studies asymptotic complexity, trees, graphs, sorting, hashing, and dynamic programming for efficient problem solving.</p>
+              </div>
+              <div class="course-chip space-y-1">
+                <p class="font-bold" data-i18n="about.kcWebTitle">INFT2205 — Web Development</p>
+                <p class="muted-text" data-i18n="about.kcWebDesc">Covers semantic HTML5, responsive CSS layout, client-side JavaScript DOM programming, and web accessibility.</p>
+              </div>
+              <div class="course-chip space-y-1 sm:col-span-2">
+                <p class="font-bold" data-i18n="about.kcOOPTitle">CSCI2106 — Object-Oriented Programming and Design</p>
+                <p class="muted-text" data-i18n="about.kcOOPDesc">Applies encapsulation, inheritance, polymorphism, SOLID principles, and modular software design patterns.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-3 text-sm pt-2">
+            <div class="course-chip space-y-1">
+              <h3 class="font-bold accent-text" data-i18n="about.sem1Title">Fall 2024 (Completed)</h3>
+              <p class="muted-text leading-relaxed" data-i18n="about.sem1List">LAN1199 Foreign Language (English, C1) • INFT1101 Information &amp; Communication Technologies • HUM1101 History of Kazakhstan • MAT1245 Calculus I • MATH1203 Linear Algebra for Engineers • CSCI1103 Programming Principles I</p>
+            </div>
+
+            <div class="course-chip space-y-1">
+              <h3 class="font-bold accent-text" data-i18n="about.sem2Title">Spring 2025 (Completed)</h3>
+              <p class="muted-text leading-relaxed" data-i18n="about.sem2List">CSCI1102 Discrete Structures • LAN1199 Foreign Language (English, C1) • MAT1246 Calculus II • HUM1141 Socio-Political Knowledge Module (Political Science, Sociology, Cultural Studies, Psychology) • CSCI1204 Programming Principles II</p>
+            </div>
+
+            <div class="course-chip space-y-1">
+              <h3 class="font-bold accent-text" data-i18n="about.sem3Title">Fall 2025 (Completed)</h3>
+              <p class="muted-text leading-relaxed" data-i18n="about.sem3List">CSCI2105 Algorithms and Data Structures • CSCI3115 Computer Systems Architecture • CSCI2104 Databases • LAN1119 Russian Language • STAT2201 Statistics • PHE108 Physical Education</p>
+            </div>
+
+            <div class="course-chip space-y-1">
+              <h3 class="font-bold accent-text" data-i18n="about.sem4Title">Spring 2026 (Completed)</h3>
+              <p class="muted-text leading-relaxed" data-i18n="about.sem4List">INFT2205 Web Development • CSCI3237 Introduction to Machine Learning • INFT2102 IT Infrastructure and Computer Networks • CSCI2106 Object-Oriented Programming and Design • LAN1176 Professional Kazakh Language • PHE108 Physical Education</p>
+            </div>
+
+            <div class="course-chip space-y-1 border-dashed">
+              <h3 class="font-bold" data-i18n="about.sem5Title">Fall 2026 (In Progress)</h3>
+              <p class="muted-text leading-relaxed" data-i18n="about.sem5List">INFT3230 IT Audit • LAN1170 Volunteer Activity • CSCI2208 Software Development Tools • INFT4111 Fundamentals of Cybersecurity • INFT3106 Business Fundamentals for Information Systems • INFT3107 Fundamentals of Information Systems</p>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t space-y-1.5">
+            <h3 class="font-bold text-base" data-i18n="about.careerTitle">Future Career Direction</h3>
+            <p class="text-sm muted-text leading-relaxed" data-i18n="about.careerBody">
+              Preparing to become a Machine Learning (ML) Engineer by building on KBTU coursework in Machine Learning, Statistics, Algorithms, Databases, and OOP.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <section class="surface-card p-6 sm:p-8 rounded-2xl border space-y-4 reveal" aria-labelledby="extra-heading">
+          <h2 id="extra-heading" class="text-xl font-bold heading-font" data-i18n="about.extraTitle">Extracurriculars &amp; Teamwork</h2>
+          <ul class="space-y-3 text-sm leading-relaxed">
+            <li class="p-3.5 rounded-xl border section-alt">
+              <strong class="block font-semibold" data-i18n="about.volleyballTitle">High School Volleyball (2 Years)</strong>
+              <span class="muted-text" data-i18n="about.volleyballBody">Trained and competed on the school volleyball team for two years, building discipline, court communication, and resilience.</span>
+            </li>
+            <li class="p-3.5 rounded-xl border section-alt">
+              <strong class="block font-semibold" data-i18n="about.mentorTitle">KBTU SITE Peer Mentor</strong>
+              <span class="muted-text" data-i18n="about.mentorBody">Selected as a Peer Mentor at KBTU's School of Information Technology and Engineering (SITE), helping first-year students adapt to university academics, coding labs, and campus community.</span>
+            </li>
+            <li class="p-3.5 rounded-xl border section-alt">
+              <strong class="block font-semibold" data-i18n="about.concertTitle">Concerts for Children with Disabilities</strong>
+              <span class="muted-text" data-i18n="about.concertBody">Volunteered at inclusive family and charity concerts dedicated to children with disabilities, assisting with venue readiness, stage logistics, and creating a warm, welcoming atmosphere.</span>
+            </li>
+            <li class="p-3.5 rounded-xl border section-alt">
+              <strong class="block font-semibold" data-i18n="about.theatreTitle">Theatre Volunteering</strong>
+              <span class="muted-text" data-i18n="about.theatreBody">Contributed behind the scenes at independent theatre performances in Almaty, helping organize stage props, lighting cues, and audience seating.</span>
+            </li>
+            <li class="p-3.5 rounded-xl border section-alt">
+              <strong class="block font-semibold" data-i18n="about.volunteerTitle">University &amp; City Volunteering</strong>
+              <span class="muted-text" data-i18n="about.volunteerBody">Contributed to KBTU student initiatives and large-scale civic events including the Almaty Marathon.</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="surface-card p-6 sm:p-8 rounded-2xl border space-y-4 reveal" aria-labelledby="interests-heading">
+          <h2 id="interests-heading" class="text-xl font-bold heading-font" data-i18n="about.interestsTitle">Personal Interests &amp; Life Beyond Code</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="p-4 rounded-xl border section-alt">
+              <p class="font-bold text-sm" data-i18n="about.intHiking">Hiking</p>
+              <p class="text-xs muted-text mt-1" data-i18n="about.intHikingDesc">Exploring alpine lakes and mountain ridges around Almaty.</p>
+            </div>
+            <div class="p-4 rounded-xl border section-alt">
+              <p class="font-bold text-sm" data-i18n="about.intSeries">Watching Series</p>
+              <p class="text-xs muted-text mt-1" data-i18n="about.intSeriesDesc">Following story-driven drama, sci-fi, and mystery series.</p>
+            </div>
+            <div class="p-4 rounded-xl border section-alt">
+              <p class="font-bold text-sm" data-i18n="about.intBooks">Reading Books</p>
+              <p class="text-xs muted-text mt-1" data-i18n="about.intBooksDesc">Reading fiction, technology essays, and analytical non-fiction.</p>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl border section-alt">
+            <p class="text-sm"><strong data-i18n="about.langHeading">Languages:</strong> <span class="muted-text" data-i18n="about.langDetail">Kazakh (Native), English (IELTS 6.5, B2), Russian (Fluent).</span></p>
+          </div>
+        </section>
+      </div>
+
+            <section class="surface-card p-6 sm:p-8 rounded-2xl border space-y-5 reveal" aria-labelledby="gallery-heading">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h2 id="gallery-heading" class="text-xl font-bold heading-font" data-i18n="about.galleryTitle">Moments &amp; Interests Gallery</h2>
+            <p class="text-sm muted-text mt-1" data-i18n="about.gallerySub">Click any photo to open the full-screen lightbox, or filter by category.</p>
+          </div>
+          <div id="gallery-filters" class="filter-bar" role="group" aria-label="Gallery category filter">
+            <button type="button" class="filter-pill" data-gallery-filter="all" aria-pressed="true" data-i18n="about.galAll">All Photos</button>
+            <button type="button" class="filter-pill" data-gallery-filter="hiking" aria-pressed="false" data-i18n="about.galHike">Alpine Hiking</button>
+            <button type="button" class="filter-pill" data-gallery-filter="volunteering" aria-pressed="false" data-i18n="about.galVol">Volunteering</button>
+            <button type="button" class="filter-pill" data-gallery-filter="campus" aria-pressed="false" data-i18n="about.galCampus">Campus &amp; Life</button>
+          </div>
+        </div>
+        <div class="gallery-grid">
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/hike-kumbel-sign.jpg" alt="Peak Kumbel Summit (3,180 m)" data-i18n-alt="about.photoKumbelAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoKumbelCap">Peak Kumbel Summit (3,180 m)</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/hike-furmanov-sign.jpg" alt="Furmanov Mountain (3,053 m)" data-i18n-alt="about.photoFurmanovAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoFurmanovCap">Furmanov Mountain (3,053 m)</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/hike-ice-cave.jpg" alt="Bogdanovich Glacier Ice Cave" data-i18n-alt="about.photoIceCaveAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoIceCaveCap">Bogdanovich Glacier Ice Cave</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="volunteering">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/vol-kbtu-mentor.jpg" alt="KBTU SITE Peer Mentor Badge" data-i18n-alt="about.photoMentorAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galVol">Volunteering</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoMentorCap">KBTU SITE Peer Mentor Badge</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="volunteering">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/vol-concert-stage.jpg" alt="Inclusive Children's Concert Volunteering" data-i18n-alt="about.photoConcertAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galVol">Volunteering</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoConcertCap">Inclusive Children's Concert Volunteering</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="volunteering">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/vol-theatre-stage.jpg" alt="Independent Theatre Stage Volunteering" data-i18n-alt="about.photoTheatreAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galVol">Volunteering</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoTheatreCap">Independent Theatre Stage Volunteering</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="volunteering">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/ach-marathon.jpg" alt="Volunteering along the Almaty Marathon route." data-i18n-alt="ach.marathonPhotoAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galVol">Volunteering</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="ach.marathonCaption">Volunteering along the Almaty Marathon route.</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/hike-snow-valley.jpg" alt="Winter Ridge — Trans-Ili Alatau" data-i18n-alt="about.photoSnowValleyAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoSnowValleyCap">Winter Ridge — Trans-Ili Alatau</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/hike-winter-lake.jpg" alt="Big Almaty Lake in Winter" data-i18n-alt="about.photoWinterLakeAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoWinterLakeCap">Big Almaty Lake in Winter</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/hike-waterfall.jpg" alt="Mountain Waterfall Trail" data-i18n-alt="about.photoWaterfallAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoWaterfallCap">Mountain Waterfall Trail</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/hike-sun-ridge.jpg" alt="Sunlit Alpine Ridge" data-i18n-alt="about.photoSunRidgeAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoSunRidgeCap">Sunlit Alpine Ridge</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/hike-visit-almaty.jpg" alt="Visit Almaty Pine Overlook" data-i18n-alt="about.photoVisitAlmatyAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoVisitAlmatyCap">Visit Almaty Pine Overlook</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/hike-bench-view.jpg" alt="Kok-Zhailau Green Valley" data-i18n-alt="about.photoBenchViewAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoBenchViewCap">Kok-Zhailau Green Valley</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/hike-summit-bell.jpg" alt="Summit Bell & Ridge" data-i18n-alt="about.photoSummitBellAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoSummitBellCap">Summit Bell & Ridge</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/hike-ridge-portrait.jpg" alt="Highland Ridge Panorama" data-i18n-alt="about.photoRidgePortraitAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoRidgePortraitCap">Highland Ridge Panorama</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="hiking">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/about-lake.jpg" alt="Mountain Lake Trail — Outdoor Hiking" data-i18n-alt="about.photoLakeAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galHike">Hiking</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoLakeCap">Mountain Lake Trail — Outdoor Hiking</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="campus">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/about-kbtu-hall.jpg" alt="KBTU Independence Hall" data-i18n-alt="about.hallPhotoAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galCampus">Campus</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.hallCaption">KBTU Independence Hall</p>
+            </div>
+          </button>
+          <button type="button" class="gallery-card" data-category="campus">
+            <div class="gallery-thumb-wrap">
+              <img src="assets/img/about-cafe.jpg" alt="Quiet Reading & Coffee Break" data-i18n-alt="about.photoCafeAlt" loading="lazy" />
+            </div>
+            <div class="gallery-card-body">
+              <span class="gallery-card-cat" data-i18n="about.galCampus">Campus</span>
+              <p class="text-sm font-semibold" data-gallery-caption data-i18n="about.photoCafeCap">Quiet Reading & Coffee Break</p>
+            </div>
+          </button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer border-t py-8 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm muted-text">
+      <p data-i18n="footer.copy">© 2026 Assem Nurzhankyzy • KBTU Information Systems</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="index.html" class="hover:underline" data-i18n="nav.home">Home</a>
+        <a href="achievements.html" class="hover:underline" data-i18n="nav.achievements">Achievements</a>
+        <a href="contact.html" class="hover:underline" data-i18n="nav.contact">Contact</a>
+        <a href="contact.html#privacy-statement" class="hover:underline" data-i18n="footer.privacy">Privacy Statement</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="gallery-lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-caption">
+    <div class="lightbox-dialog">
+      <button type="button" id="lightbox-close" class="lightbox-btn lightbox-close-abs" aria-label="Close lightbox" data-i18n-aria="about.lightboxClose">&times;</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <p id="lightbox-caption" class="text-sm font-semibold"></p>
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" id="lightbox-prev" class="lightbox-btn" aria-label="Previous photo" data-i18n-aria="about.lightboxPrev">&lsaquo;</button>
+          <button type="button" id="lightbox-next" class="lightbox-btn" aria-label="Next photo" data-i18n-aria="about.lightboxNext">&rsaquo;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" data-i18n-aria="nav.backToTop">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"></path>
+    </svg>
+  </button>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
