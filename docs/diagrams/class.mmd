@@ -1,0 +1,34 @@
+classDiagram
+    class HTMLPages {
+      +index.html
+      +about.html
+      +achievements.html
+      +contact.html
+      +404.html
+    }
+    class StylesCSS {
+      +ThemeTokens(light, dark)
+      +AccentMoods(indigo, glacier, theatre)
+      +FlipCardsAndParallax()
+      +ReducedMotionRules()
+    }
+    class I18nEngine {
+      -localeCache: Map
+      +resolveInitialLang() string
+      +setLanguage(lang) Promise
+      +applyTranslations(dict, fallback) void
+      +t(key) string
+    }
+    class MainController {
+      +initTheme() void
+      +initAccentTheme() void
+      +initWelcomeSplash() void
+      +initCourseFilters() void
+      +initGalleryAndLightbox() void
+      +initFlipCards() void
+      +initContactForm() void
+    }
+    HTMLPages --> StylesCSS : links
+    HTMLPages --> I18nEngine : defers
+    HTMLPages --> MainController : defers
+    MainController --> I18nEngine : calls PortfolioI18n.t()

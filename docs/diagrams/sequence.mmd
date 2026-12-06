@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor Visitor
+    participant Doc as HTML Document
+    participant Boot as Inline Head Bootstrap
+    participant I18n as assets/js/i18n.js
+    participant JSON as assets/locales/{lang}.json
+    Visitor->>Doc: Open page (e.g., about.html)
+    Doc->>Boot: Read portfolio_theme & portfolio_lang
+    Boot->>Doc: Set data-theme and i18n-loading (if lang != en)
+    Doc->>I18n: DOMContentLoaded -> setLanguage(lang)
+    I18n->>JSON: fetch("assets/locales/{lang}.json")
+    JSON-->>I18n: Return 284 translated keys
+    I18n->>Doc: Update text, title, meta description, alts & ARIA
+    I18n->>Doc: Set BCP-47 lang & remove i18n-loading

@@ -6,7 +6,7 @@
 
 ## 2. Privacy & Content Rules (Strict)
 - **Publicly Approved Only:** Full name (`Assem Nurzhankyzy`), KBTU Information Systems major, Berdikulov school (Uzynagash), completed/current KBTU course codes & titles with descriptions, IELTS 6.5 (CEFR B2), KBTU & Almaty Marathon volunteering, 2-year high school volleyball, personal interests (hiking, watching series, reading books), ML Engineer goal, and `ass_nurzhankyzy@kbtu.kz`.
-- **Forbidden PII:** Never commit or publish Student ID (`24B031947`), home address, phone number, numeric grades/GPA, certificate serial numbers, or unconsented third-party portraits.
+- **Forbidden PII:** Never commit or publish Student ID (`[OMITTED_STUDENT_ID]`), home address, phone number, numeric grades/GPA, certificate serial numbers, or unconsented third-party portraits.
 - **Image Hygiene:** Strip all EXIF/GPS metadata from JPEGs before adding to `assets/img/`.
 
 ## 3. Coding, Localization & Accessibility Standards

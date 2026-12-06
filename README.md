@@ -28,7 +28,8 @@ A responsive, accessible (WCAG 2.1 AA), multilingual personal website built with
 - **Utility CSS Architecture & Conventions:** Inspired by Tailwind CSS (**MIT License**)
 - **Typography (`Inter` & `Plus Jakarta Sans`):** Google Fonts (**SIL Open Font License 1.1**)
 - **Theme Toggle Icons (Sun & Moon):** Adapted from Feather Icons (**MIT License**)
-- **Original Badges (`cert-badge.svg`, `kbtu-logo.png`) & Personal Photographs:** Created and owned by Assem Nurzhankyzy
+- **Original Badges (`cert-badge.svg`) & Personal Photographs:** Created and owned by Assem Nurzhankyzy (all 19 JPEGs are EXIF-stripped).
+- **KBTU Logo (`kbtu-logo.png`):** Official emblem of Kazakh-British Technical University (KBTU), used solely for academic identification on the student portfolio.
 
 ## Local Preview
 ```bash

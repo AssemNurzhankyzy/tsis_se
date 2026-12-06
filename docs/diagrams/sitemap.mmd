@@ -1,0 +1,13 @@
+flowchart TD
+    Home["index.html (Home: Hero, 3 Stats, 3 Pillars, Life Beyond Code)"]
+    About["about.html (Story, Education, 29 Courses, Skyline, 18-Photo Lightbox)"]
+    Ach["achievements.html (Projects, Tech Stack, Flip-Card Volunteering, Certificates)"]
+    Contact["contact.html (Public KBTU Email, Privacy Statement, Validated Form)"]
+    Err404["404.html (Not Found Fallback)"]
+    Home <--> About
+    Home <--> Ach
+    Home <--> Contact
+    About <--> Ach
+    About <--> Contact
+    Ach <--> Contact
+    Home -.-> Err404
